@@ -9,7 +9,7 @@
   <b>Storage governance & instant search, brilliantly native.</b><br />
   专为 Windows 10 与 11 打造的纯 Rust 原生工业级桌面资产治理中枢。<br />
   NTFS MFT 裸盘秒级直读、底层原生 Win32 API 零外部子进程、国民社办深度瘦身、跨卷目录透明软搬迁、系统原生 SQLite 挤水分与全天候智能自愈。<br />
-  单一二进制绿色便携，零外部依赖，287/287 单元测试全绿，100% 本地离线毫秒运转。
+  当前公开版为 v0.5.0。v0.5.1 仍在验收，尚未公开发布。
 </p>
 
 <p align="center">
@@ -17,7 +17,6 @@
   <a href="https://github.com/manhua-man/cleanflow-pro-web/releases/latest"><img alt="Latest Release" src="https://img.shields.io/badge/release-v0.5.0-0ea5e9?style=flat-square" /></a>
   <a href="https://github.com/manhua-man/cleanflow-pro-web/releases"><img alt="Package" src="https://img.shields.io/badge/package-portable%20zip-10b981?style=flat-square" /></a>
   <a href="#"><img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20(x64)-0078d4?style=flat-square" /></a>
-  <a href="#"><img alt="Tests" src="https://img.shields.io/badge/tests-287%2F287%20passed-10b981?style=flat-square" /></a>
   <a href="#"><img alt="Privacy" src="https://img.shields.io/badge/privacy-100%25%20local%20only-6366f1?style=flat-square" /></a>
   <a href="#"><img alt="Style" src="https://img.shields.io/badge/style-zero%20emoji-ec4899?style=flat-square" /></a>
 </p>
@@ -34,8 +33,8 @@
 
 | 分发版本 | 适用系统 | 文件类型与大小 | 说明 |
 | :--- | :--- | :--- | :--- |
-| **绿色便携包 (推荐)** | Windows 10 / 11 (64位) | [CleanFlow-Pro-v0.5.0-win64.zip](https://github.com/manhua-man/cleanflow-pro-web/releases/latest) (~4.82 MB) | 解压即用，内含主程序、配置规则与体验者快速上手指南 |
-| **独立便携可执行文件** | Windows 10 / 11 (64位) | [cleanflow.exe](https://github.com/manhua-man/cleanflow-pro-web/releases/latest) (~15.5 MB) | 单文件独立运行，内置全量 Fluent 2 UI 与嵌入式规则引擎 |
+| **绿色便携包 (推荐)** | Windows 10 / 11 (64位) | [CleanFlow-Pro-v0.5.0-win64.zip](https://github.com/manhua-man/cleanflow-pro-web/releases/download/v0.5.0/CleanFlow-Pro-v0.5.0-win64.zip) (4.45 MiB) | 解压即用，内含主程序、配置规则与体验者快速上手指南 |
+| **独立便携可执行文件** | Windows 10 / 11 (64位) | [cleanflow.exe](https://github.com/manhua-man/cleanflow-pro-web/releases/download/v0.5.0/cleanflow.exe) (10.86 MiB) | 单文件独立运行，内置全量 Fluent 2 UI 与嵌入式规则引擎 |
 
 ---
 
